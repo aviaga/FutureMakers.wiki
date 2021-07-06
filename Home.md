@@ -2,10 +2,10 @@
 
 ## Table of Contents
 * #### Responses
-    -  Day 1: 07/06/21
-    -  Day 2: 07/07/21
-    -  Day 3: 07/08/21
-    - ##### Day 4: 07/09/21
+    -  [07/06/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070621)
+    -  [07/07/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070721)
+    -  [07/08/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070821)
+    -  [07/09/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070921)
    
 * #### [Placeholder for next section]
 * #### [Placeholder for another section]
@@ -14,14 +14,13 @@
 *** 
 
 ### Responses
-* **Day 1: 07/06/21**    
-[Text]
+* ##### 07/06/21    
+     [Text]
+* ##### 07/07/21   
+     [Text]
+* ##### 07/08/21    
+     [Text]
+* ##### 07/09/21    
+     [Text]
 
-* **Day 2: 07/07/21**   
-[Text]
-* **Day 3: 07/08/21**   
-[Text]
-* **Day 4: 07/09/21**    
-[Text]
 
-**sd**
