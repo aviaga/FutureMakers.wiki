@@ -15,12 +15,12 @@
 
 ### Responses
 * ##### 07/06/21    
-     [Text]
+    Throughout the course of the program, I want to learn more about and gain a deeper understanding of the different aspects and applications of AI and Machine Learning. I don't have any specific technical skill in mind that I want to learn specifically, but rather just want to explore and get a feel for the field in general. I'm looking forward to the summer ahead!
 * ##### 07/07/21   
-     [Text]
+     [Placeholder for text to be filled later]
 * ##### 07/08/21    
-     [Text]
+     [Placeholder for text to be filled later]
 * ##### 07/09/21    
-     [Text]
+     [Placeholder for text to be filled later]
 
 
