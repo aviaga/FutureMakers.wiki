@@ -33,7 +33,11 @@ ii. The statement is false, and should read: Scikit-Learn does not have the powe
 **Action Item:** The dataset I found was on dogs and cats, with the goal being to create some sort of model that correctly identifies if a given picture is of a cat or a dog. Here is the link to the dataset: https://www.kaggle.com/c/dogs-vs-cats/data. The Deep Learning Algorithm that I would use is of pattern recognition, and in terms of the type of Machine Learning, I would either use Classification or Clustering. Since the data has many pictures of cats and dogs, I think it would be most beneficial to train the model to recognize patterns that exist in each animal. In other words, the question I would pose is "what features/characteristics do cats have that dogs do not, and vice versa?" Depending on whether or not the data being fed to the model has class labels (that information was not provided explicitly in the data), I would use Supervised or Unsupervised Learning in the Classification or Clustering section, respectively.
 
 * ##### 07/12/21 
-    [Placeholder for text]
+    **Reflection:** Today, I learned more about what Tensors really are as well as about libraries such as TensorFlow, Keras, and Pytorch.     
+**Action Item(s):**    
+i. Tensors are multi-dimensional arrays that have shape, rank, axis/dimensions, and size. Essentially, they are containers that can hold data in a number, N, of dimensions. For example, a tensor could be a scalar shape (rank/dimension of 0), a vector (rank/dimension of 1), a matrix (rank/dimension of 2), a cube of matrices (rank/dimension of 3), or anything larger. Although each of these shapes are technically considered "tensors", a tensor is generally thought of as anything with 3 or more dimensions.   
+ii. I noticed that the computations that I ran in the TensorFlow programs in the tutorial had to be manually "activated" to display what is desired by running code in an Interactive Session.
+
 * ##### 07/13/21   
     [Placeholder for text]
 * ##### 07/14/21   
