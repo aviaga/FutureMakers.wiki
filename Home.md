@@ -19,11 +19,23 @@
 * ##### 07/07/21   
      In Dr. David Kong's leadership seminar today, I learned how to properly and effectively communicate the person who I am. Specifically, I learned that when telling someone about myself, I should start talking about a challenge that I faced, then transition into what I did to solve it, and finally, I should talk about something I did to address the issue on a broader level and/or make a call to action, depending on the situation. The seminar also allowed me to see and really grasp the idea of how even the smallest of things can truly make a difference in the world. 
 * ##### 07/08/21    
-     Today, I learned about what machine learning is from a more technical standpoint. In that regard, one of my key takeaways was the different steps involved in the machine learning process.   
-**Technical questions/answers**    
+     **Reflection:** Today, I learned about what machine learning is from a more technical standpoint. In that regard, one of my key takeaways was the different steps involved in the machine learning process.   
+**Action Item(s):**    
 i. The difference between Supervised and Unsupervised learning is the type/specificity of the data that is given, and consequently, the resulting models. The data fed into a Supervised Learning model usually has class labels declared and learns from feedback to predict outcomes. It yields the Regression and Classification deep learning models. In contrast, the data fed into an Unsupervised Learning model does not have class labels, and therefore, there is no feedback. The model instead picks up on patterns, and this type of model leads to the Clustering type of machine learning.    
 ii. The statement is false, and should read: Scikit-Learn does not have the power to visualize data without a Graphviz, Pandas, or other data analysis libraries. The reason for this is that this library is useful for extracting and analyzing data, but lacks the capability to display it and needs to utilize some of the aforementioned libraries for doing so.
 * ##### 07/09/21    
-     [Placeholder for text to be filled later]
+     **Reflection:** Today, I learned more about the differences between Deep Learning and Machine Learning, as well as about the different processing units (CPUs, GPUs, and TPUs). Before today, I only knew about the more commonly used CPUs!   
+**Action Item:** The dataset I found was on dogs and cats, with the goal being to create some sort of model that correctly identifies if a given picture is of a cat or a dog. This dataset is attached to the code section in my Github, and here is the link to it as well: https://www.kaggle.com/c/dogs-vs-cats/data. The Deep Learning Algorithm that I would use is of pattern recognition, and in terms of the type of Machine Learning, I would either use Classification or Clustering. Since the data has many pictures of cats and dogs, I think it would be most beneficial to train the model to recognize patterns that exist in each animal. In other words, the question I would pose is "what features/characteristics do cats have that dogs do not, and vice versa?" Depending on whether or not the data being fed to the model has class labels (that information was not provided explicitly in the data), I would use Supervised or Unsupervised Learning in the Classification or Clustering section, respectively.
+
+* ##### 07/12/21 
+    [Placeholder for text]
+* ##### 07/13/21   
+    [Placeholder for text]
+* ##### 07/14/21   
+    [Placeholder for text]
+* ##### 07/15/21  
+    [Placeholder for text] 
+* ##### 07/16/21   
+    [Placeholder for text]   
 
 
