@@ -39,7 +39,7 @@ i. Tensors are multi-dimensional arrays that have shape, rank, axis/dimensions, 
 ii. I noticed that the computations that I ran in the TensorFlow programs in the tutorial had to be manually "activated" to display what is desired by running code in an Interactive Session.
 
 * ##### 07/13/21   
-    [Placeholder for text]
+    In today's meetings and activities, I gained a high-level understanding about how Artificial Neural Networks work as well as about the model training process. I believe this information will be very helpful, not only for writing and implementing code in the Create-a-thon, but also potentially for a future career. I also became more familiar with Kaggle and what a basic Neural Network model's code looks like. 
 * ##### 07/14/21   
     [Placeholder for text]
 * ##### 07/15/21  
