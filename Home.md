@@ -41,7 +41,7 @@ ii. I noticed that the computations that I ran in the TensorFlow programs in the
 * ##### 07/13/21   
     In today's meetings and activities, I gained a high-level understanding about how Artificial Neural Networks work as well as about the model training process. I believe this information will be very helpful, not only for writing and implementing code in the Create-a-thon, but also potentially for a future career. I also became more familiar with Kaggle and what a basic Neural Network model's code looks like. 
 * ##### 07/14/21   
-    [Placeholder for text]
+    Today, I learned more about Convolutional Neural Networks (CNNs) and was able to explore and visualize how CNNs work. Specifically, I learned about how CNNs have 4 distinct layers (CONV, Activation, Pooling, Fully Connected) and how the process of the data transfer and image reduction occurs in the hidden layer of a feed-forward neural network. 
 * ##### 07/15/21  
     [Placeholder for text] 
 * ##### 07/16/21   
