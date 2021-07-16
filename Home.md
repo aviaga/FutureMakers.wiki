@@ -43,7 +43,7 @@ ii. I noticed that the computations that I ran in the TensorFlow programs in the
 * ##### 07/14/21   
     Today, I learned more about Convolutional Neural Networks (CNNs) and was able to explore and visualize how CNNs work. Specifically, I learned about how CNNs have 4 distinct layers (CONV, Activation, Pooling, Fully Connected) and how the process of the data transfer and image reduction occurs in the hidden layer of a feed-forward neural network. 
 * ##### 07/15/21  
-    [Placeholder for text] 
+    I learned about bias in Machine Learning models today and the major societal impacts such bias may lead to. Consequently, I learned that to prevent having bias in a model, one should strive for diversity in terms of the data that is collected and should carefully assess the outcomes of the model to ensure that no bias is present. 
 * ##### 07/16/21   
     [Placeholder for text]   
 
