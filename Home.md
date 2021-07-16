@@ -1,7 +1,7 @@
 # My SureStart FutureMakers Profile
 
 ## Table of Contents
-* #### Responses
+* #### [Responses](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-1)
     -  [07/06/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070621)
     -  [07/07/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070721)
     -  [07/08/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070821)
@@ -12,7 +12,7 @@
     -  [07/15/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071521)
     -  [07/16/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071621)
    
-* #### [Placeholder for next section]
+* #### [Reflections](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-2)
 * #### [Placeholder for another section]
 
 
@@ -48,3 +48,7 @@ ii. I noticed that the computations that I ran in the TensorFlow programs in the
     [Placeholder for text]   
 
 
+### Reflections
+* ##### 07/15/21 
+    1. I think Machine Learning and AI concepts were utilized in the design of the game by simulating what occurs in the real-world. Specifically, one instance of ML in the game was when the computer started deciding who to hire and who to reject. The model learned what qualities an ideal candidate to hire should possess, and did so by analyzing who I manually selected to hire and who to not accept (the "train" data). When making decisions as the hiring manager, I ended up choosing more people of one color as opposed to the other. This was not because of an inherent bias, but rather because those people generally and coincidentally happened to have the qualities that I valued. I would have chosen more people of the other color if they had the qualities I was looking for, but that was just not the case. However, the model implicitly assumed that those of one color should not be picked to be hired, even when they had an excellent profile. This demonstrates the idea of how an unintentional bias can have severe societal consequences that are multiplied by a ML model. 
+   2. An example of a 
