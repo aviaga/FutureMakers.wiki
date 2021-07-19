@@ -11,6 +11,11 @@
     -  [07/14/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071421)
     -  [07/15/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071521)
     -  [07/16/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071621)
+    -  [07/19/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071921)
+    -  [07/20/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072021)
+    -  [07/21/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072121)
+    -  [07/22/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072221)
+    -  [07/23/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072321)
    
 * #### [Reflections](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-2)
 * #### [Placeholder for another section]
@@ -47,6 +52,17 @@ ii. I noticed that the computations that I ran in the TensorFlow programs in the
 * ##### 07/16/21   
     **Reflection:** Today's projects, meetings, and activities revolved around getting a deeper understanding of Convolutional Neural Networks (CNNs). In that regard, I learned about the different CNN components and how they work together to produce an output.      
     **Action Item:** The main differences between Convolution Neural Networks and Fully Connected Neural Networks are those pertaining to application and structure. CNNs usually take images as input, whereas a Fully Connected Neural Network can take any data type as an input. Both CNNs and Fully Connected Neural Networks have an input layer, a hidden layer, and an output layer. However, a CNN has many different layers within the hidden layer, with some key ones being the CONV Layer, the Activation Layer, the Pooling Layer, and the Fully Connected Layer. In contrast, the Fully Connected Neural Network just has all neurons within each layer connected with all neurons in the other layer, with nothing deeper within the hidden layer.
+* ##### 07/19/21
+    [Placeholder for text]    
+* ##### 07/20/21
+    [Placeholder for text]    
+* ##### 07/21/21
+    [Placeholder for text]    
+* ##### 07/22/21
+    [Placeholder for text]   
+* ##### 07/23/21
+    [Placeholder for text]    
+  
 
 
 ### Reflections
