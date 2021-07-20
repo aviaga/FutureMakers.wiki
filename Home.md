@@ -53,7 +53,7 @@ ii. I noticed that the computations that I ran in the TensorFlow programs in the
     **Reflection:** Today's projects, meetings, and activities revolved around getting a deeper understanding of Convolutional Neural Networks (CNNs). In that regard, I learned about the different CNN components and how they work together to produce an output.      
     **Action Item:** The main differences between Convolution Neural Networks and Fully Connected Neural Networks are those pertaining to application and structure. CNNs usually take images as input, whereas a Fully Connected Neural Network can take any data type as an input. Both CNNs and Fully Connected Neural Networks have an input layer, a hidden layer, and an output layer. However, a CNN has many different layers within the hidden layer, with some key ones being the CONV Layer, the Activation Layer, the Pooling Layer, and the Fully Connected Layer. In contrast, the Fully Connected Neural Network just has all neurons within each layer connected with all neurons in the other layer, with nothing deeper within the hidden layer.
 * ##### 07/19/21
-    [Placeholder for text]    
+    Today, I learned about loss functions, with specific ideas revolving around how there are different loss functions for different model types, the loss functions' uses, and how to implement them. I also learned about optimizers and the role Gradient Descent and Learning Rate plays in the development of a model.    
 * ##### 07/20/21
     [Placeholder for text]    
 * ##### 07/21/21
