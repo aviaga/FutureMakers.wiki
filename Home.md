@@ -65,9 +65,9 @@ _Please see the "code" section of my repo for completion of the 2nd part of the 
 **Action Item:**     
     There are many advantages of the Rectified Linear Activation function (ReL), and the function has a number of different uses. Some of the main advantages of using such a function include allowing for less intensive computations, sparse representation, linear behavior, and the ability to train deeper networks. In regard to the first benefit, a ReL function can be implemented very easily without needing a costly exponential function that is used in many other activation functions. Furthermore, sparse representation, which is something where negative input values output "true" zero values, is an advantage for models as it allows for simplicity. Going along with this similar theme, it is often said that linear functions allow for easy optimization. Since a ReL function is essentially a piecewise linear function, it is very easy to manipulate and optimize. Because of these various improvements, the ReL function is also extensively used for training deep neural networks. [[Source](https://machinelearningmastery.com/rectified-linear-activation-function-for-deep-learning-neural-networks/)]   
 When looking at the function's usage, it is mainly used as the activation function for hidden layers that have a multilayer perceptron structure or for Convolutional Neural Networks (CNNs). Specifically, one usage of this ReL function is for the classification of a given image into an integer values, as implemented by using the MNIST dataset.
-
 * ##### 07/21/21
-    [Placeholder for text]    
+    **Reflection:** Today, I learned more about the importance of considering ethics when building a Machine Learning model and the tradeoffs that one may need to make to maintain a notion of fairness. Today's Action Item also furthered my understanding of Machine Learning models as they relate to Facial Recognition, and consequently, I was made aware of the vast amount of personal data that one could potentially collect by implementing these types of models.     
+**Action Item:** _Please see the "code" section of my Github repo_
 * ##### 07/22/21
     [Placeholder for text]   
 * ##### 07/23/21
