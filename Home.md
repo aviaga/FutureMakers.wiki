@@ -69,7 +69,7 @@ When looking at the function's usage, it is mainly used as the activation functi
     **Reflection:** Today, I learned more about the importance of considering ethics when building a Machine Learning model and the tradeoffs that one may need to make to maintain a notion of fairness. Today's Action Item also furthered my understanding of Machine Learning models as they relate to Facial Recognition, and consequently, I was made aware of the vast amount of personal data that one could potentially collect by implementing these types of models.     
 **Action Item:** _Please see the "code" section of my Github repo_
 * ##### 07/22/21
-    **Reflection:** Today's meetings and activities were centered on image classification. I learned about the process/pipeline for building an Image Classification model, gained insight into different challenges and considerations with regard to this process, and also got an opportunity to reinforce my understanding of ML models in general    
+    **Reflection:** Today's meetings and activities were centered on image classification. I learned about the process/pipeline for building an Image Classification model, gained insight into different challenges and considerations with regard to this process, and also got an opportunity to reinforce my understanding of ML models in general.    
 **Action Item:** _Please see the "code" section of my Github repo_
 * ##### 07/23/21
     [Placeholder for text]    
