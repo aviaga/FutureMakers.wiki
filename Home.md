@@ -16,6 +16,11 @@
     -  [07/21/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072121)
     -  [07/22/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072221)
     -  [07/23/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072321)
+    -  [07/26/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072621)
+    -  [07/27/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072721)
+    -  [07/28/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072821)
+    -  [07/29/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072921)
+    -  [07/30/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#073021)
    
 * #### [Reflections](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-2)
 * #### [Placeholder for another section]
@@ -72,8 +77,24 @@ When looking at the function's usage, it is mainly used as the activation functi
     **Reflection:** Today's meetings and activities were centered on image classification. I learned about the process/pipeline for building an Image Classification model, gained insight into different challenges and considerations with regard to this process, and also got an opportunity to reinforce my understanding of ML models in general.    
 **Action Item:** _Please see the "code" section of my Github repo_
 * ##### 07/23/21
-    [Placeholder for text]    
-  
+    **Reflection:** In today's class and meetings, I learned about problems that models may encounter regarding generalization, with specific issues being underfitting and overfitting. I explored and learned about different ways to overcome these issues, such as regularization techniques.    
+**Action Item:** When I changed the loss function to regression (mean squared error from binary cross entropy) in my Housing Prices Project from Day 14, I observed that the net accuracy improved by ~1% (from around 90% to around 91%).    
+_Please also see the "code" section of my Github repo for the other parts of the Action Item_    
+* ##### 07/26/21
+     **Reflection:** [Placeholder for text]   
+**Action Item:** [Placeholder for text]    
+* ##### 07/27/21
+    **Reflection:** [Placeholder for text]       
+**Action Item:** [Placeholder for text]        
+* ##### 07/28/21
+    **Reflection:** [Placeholder for text]      
+**Action Item:** [Placeholder for text]        
+* ##### 07/29/21
+    **Reflection:** [Placeholder for text]   
+**Action Item:** [Placeholder for text]       
+* ##### 07/30/21
+    **Reflection:** [Placeholder for text]   
+**Action Item:** [Placeholder for text]        
 
 
 ### Reflections
