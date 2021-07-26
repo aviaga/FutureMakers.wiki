@@ -78,7 +78,7 @@ When looking at the function's usage, it is mainly used as the activation functi
 **Action Item:** _Please see the "code" section of my Github repo_
 * ##### 07/23/21
     **Reflection:** In today's class and meetings, I learned about problems that models may encounter regarding generalization, with specific issues being underfitting and overfitting. I explored and learned about different ways to overcome these issues, such as regularization techniques.    
-**Action Item:** When I changed the loss function to regression (mean squared error from binary cross entropy) in my Housing Prices Project from Day 14, I observed that the net accuracy improved by ~1% (from around 90% to around 91%).    
+**Action Item:** When I changed the loss function to regression (mean squared error from binary cross entropy) in my Housing Prices Project from Day 14, I observed that the net accuracy decreased. The amount of accuracy that was decreased was highly variable from run-to-run, with changes ranging from a 1-7% reduction in accuracy.    
 _Please also see the "code" section of my Github repo for the other parts of the Action Item_    
 * ##### 07/26/21
      **Reflection:** [Placeholder for text]   
