@@ -81,8 +81,8 @@ When looking at the function's usage, it is mainly used as the activation functi
 **Action Item:** When I changed the loss function to regression (mean squared error from binary cross entropy) in my Housing Prices Project from Day 14, I observed that the net accuracy decreased. The amount of accuracy that was decreased was highly variable from run-to-run, with changes ranging from a 1-7% reduction in accuracy.    
 _Please also see the "code" section of my Github repo for the other parts of the Action Item_    
 * ##### 07/26/21
-     **Reflection:** [Placeholder for text]   
-**Action Item:** [Placeholder for text]    
+     **Reflection:** Today's discussion primarily focused on autoencoders and the techniques of downsampling and upsampling in today's meetings. An autoencoder is basically a type of neural network that performs downsampling and upsampling, respectively. In today's Action Item, I was able to explore the application of these autoencoders, with 2 of the most common uses being dimensionality reduction and data denoising.    
+**Action Item:** _Please see the "code" section of my Github repo for both parts of the Action Item_        
 * ##### 07/27/21
     **Reflection:** [Placeholder for text]       
 **Action Item:** [Placeholder for text]        
@@ -97,7 +97,7 @@ _Please also see the "code" section of my Github repo for the other parts of the
 **Action Item:** [Placeholder for text]        
 
 
-### Reflections
+### Reflections (Technical)
 * ##### 07/15/21 
     1. I think Machine Learning and AI concepts were utilized in the design of the game by simulating what occurs in the real-world. Specifically, one instance of ML in the game was when the computer started deciding who to hire and who to reject. The model learned what qualities an ideal candidate to hire should possess, and did so by analyzing who I manually selected to hire and who to not accept (the "train" data). When making decisions as the hiring manager, I ended up choosing more people of one color as opposed to the other. This was not because of an inherent bias, but rather because those people generally and coincidentally happened to have the qualities that I valued. I would have chosen more people of the other color if they had the qualities I was looking for, but that was just not the case. However, the model implicitly assumed that those of one color should not be picked to be hired, even when they had an excellent profile. This demonstrates the idea of how an unintentional bias can have severe societal consequences that are multiplied by a ML model. 
    2. An example of a real-world biased machine learning model is in job applications, specifically with regard to demographic questions. Although applications are usually (though not always) reviewed manually currently, I am assuming that as AI and Machine Learning become more ingrained in society, this will change and more companies will start using AI to aid in the hiring process. Almost everyone in the world is biased in favor or against others in society to some degree, and these biases transfer into the model. ML models are and will continue to be biased to favor people with a certain background (age, race, religion, residency status, income/wealth, etc..). To offset this issue, a solution would be to either (1) hire more people with diverse backgrounds so that the model can be trained with less biased data, or (2) eliminate the demographic information section entirely. I selected this specific biased model because I feel that this is something that will have a profound impact on me and my career going forward.     
