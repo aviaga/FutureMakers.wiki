@@ -84,8 +84,10 @@ _Please also see the "code" section of my Github repo for the other parts of the
      **Reflection:** Today's discussion primarily focused on autoencoders and the techniques of downsampling and upsampling in today's meetings. An autoencoder is basically a type of neural network that performs downsampling and upsampling, respectively. In today's Action Item, I was able to explore the application of these autoencoders, with 2 of the most common uses being dimensionality reduction and data denoising.    
 **Action Item:** _Please see the "code" section of my Github repo for both parts of the Action Item_        
 * ##### 07/27/21
-    **Reflection:** [Placeholder for text]       
-**Action Item:** [Placeholder for text]        
+    **Reflection:** Today, I learned about Affective Computing and its growing importance in the world. As part of today's Action Item, I explored this area of AI and gained insight into how a model can take a voice as an input and analyze it.          
+**Action Item:**     
+i. On the model: The project I completed was adapted from Mitesh Puthran's Speech Motion Analyzer Project (https://github.com/MITESHPUTHRANNEU/Speech-Emotion-Analyzer) as well as from my team mentor's code. The model did an okay job of analyzing my voice inputs correctly. _Please see the "code" section of my Github repo for its implementation (another part of today's Action Item)._    
+ii. On Affective Computing: There are many applications of Affective Computing, with some broad areas of focus being the fields of health and medicine, entertainment, and education. In regard to the idea of healthcare, Affective Computing could help doctors with diagnosing someone with a certain disease or with monitoring their overall mental state. An example of Affective Computing in the area of entertainment could be helping someone choose a T.V show they want to watch based on their mood. In the world of education, this technology could be used to measure how well students are learning the material with regard to the focus level that they display. It is important to note, however, that this list is not inclusive of all of the applications of Affective Computing; these are just a few of the more common uses.            
 * ##### 07/28/21
     **Reflection:** [Placeholder for text]      
 **Action Item:** [Placeholder for text]        
