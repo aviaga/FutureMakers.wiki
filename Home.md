@@ -95,8 +95,8 @@ i. On the Lesson Plan: I did not implement one of the NLP projects mentioned in 
 ii. On GPT-2: I believe that an important step in the modeling building process is to consider the ethical implications of GPT-2 and other big NLP models. GPT-2 is one of the most accurate Transformers for NLP modeling, specifically with regard to generative text. However, there are several arguably significant ethical tradeoffs that users need to make in exchange for using the service. One key point here is that models of this size and scope are often trained with data from social media (Twitter, Reddit, etc..), which can contain misinformation and cause the model to learn incorrect things. Apart from that, the usual issues of biases and poor data quality are present. Perhaps most significantly, however, is that the developer of the AI software, OpenAI, has chosen not to reveal the tools' algorithms. This makes it hard for users to verify the validity and authenticity of GPT-2's code. [[Source]](https://www.scu.edu/ethics/focus-areas/technology-ethics/resources/open-source-ai-to-release-or-not-to-release-the-gpt-2-synthetic-text-generator/)    
 iii. _Please also see the "code" section of my Github repo for today's coding projects_       
 * ##### 07/29/21
-    **Reflection:** [Placeholder for text]   
-**Action Item:** [Placeholder for text]       
+    **Reflection:** The meetings and projects for today revolved around Computer Vision. I learned what this field of AI is, some of its applications, and got the opportunity to see it in action in today's Action Item.       
+**Action Item:** _[To be completed]_       
 * ##### 07/30/21
     **Reflection:** [Placeholder for text]   
 **Action Item:** [Placeholder for text]        
