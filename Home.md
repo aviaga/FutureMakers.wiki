@@ -96,10 +96,10 @@ ii. On GPT-2: I believe that an important step in the modeling building process 
 iii. _Please also see the "code" section of my Github repo for today's coding projects_       
 * ##### 07/29/21
     **Reflection:** The meetings and projects for today revolved around Computer Vision. I learned what this field of AI is, some of its applications, and got the opportunity to see it in action in today's Action Item.       
-**Action Item:** _[To be completed]_       
+**Action Item:** _Please see the "code" section of my Github repo_       
 * ##### 07/30/21
-    **Reflection:** [Placeholder for text]   
-**Action Item:** [Placeholder for text]        
+    **Reflection:** Today, I had an opportunity to revise what I had learned over the course of the last 4 weeks. No new technical concepts were covered with regard to Machine Learning specifically, however, I gained insight into the entrepreneurial process to help prepare myself for the Create-a-thon.    
+**Action Item:** _None_        
 
 
 ### Reflections (Technical)
