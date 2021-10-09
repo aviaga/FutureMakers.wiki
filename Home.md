@@ -1,5 +1,5 @@
 # My SureStart MIT FutureMakers Profile
-
+_The information below provides additional context to some of the things I worked on during the program, and also contains a documentation of my thought's on the day's lessons and work that I needed to complete ("Action Items")_
 ## Table of Contents
 * #### [Responses](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-1)
     -  [07/06/21](https://github.com/aviaga/SureStart-Profile/wiki/Home/_edit#070621)
@@ -22,6 +22,8 @@
     -  [07/29/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072921)
     -  [07/30/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#073021)
 * #### [Reflections](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-2)
+    - [07/15/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#071521-1)
+    - [07/23/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#072321-1)
 
 *** 
 
