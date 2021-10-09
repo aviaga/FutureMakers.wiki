@@ -23,8 +23,6 @@
     -  [07/30/21](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#073021)
    
 * #### [Reflections](https://github.com/aviaga/FutureMakers/wiki/Home/_edit#responses-2)
-* #### [Placeholder for another section]
-
 
 *** 
 
